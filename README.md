@@ -1,6 +1,6 @@
 # David Garza
 
-### Systems & Infrastructure Engineer
+### Information Technology & Networking
 
 I design, deploy, secure, and maintain application infrastructure with a focus on identity, networking, self-hosted services, and web systems.
 
